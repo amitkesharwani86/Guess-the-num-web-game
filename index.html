@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameBox">
+    <h2>🎯Guess the value(1-10)</h2>
+
+    <label>Press button to generate</label>
+    <button onclick="generate()">Generate</button>
+    <h3 id="generateval"></h3>
+
+    <input type="text" id="getvalue" placeholder="Enter your guess">
+    <button id="submite">Check</button>
+
+    <h3 id="putvalue"></h3>
+    <p id="attempts">Attempts: 0</p>
+
+    <button id="playAgain" onclick="playAgain()" style="display:none;">
+        🔄 Play Again
+    </button>
+
+    <!-- Sounds -->
+    <audio id="winSound" src="https://assets.mixkit.co/sfx/preview/mixkit-achievement-bell-600.mp3"></audio>
+    <audio id="loseSound" src="https://assets.mixkit.co/sfx/preview/mixkit-wrong-answer-fail-notification-946.mp3"></audio>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
